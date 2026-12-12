@@ -17,12 +17,25 @@ I used Generative AI as a supporting tool throughout these projects to help impr
 
 Projects completed in this course:<br>
 Project 1<br>
-AI Orchestrator to direct an LLM to generate Python code, then execute and validate that code within a Google Colab notebook to analyze business data.
+AI-Orchestrated Business Data Analysis: Used AI-generated Python code in Google Colab to create, clean, and analyze e-commerce transaction data to identify customer purchasing trends and key business metrics.
+
 Project 2<br>
+Employee Attrition Prediction: Analyzed workforce demographics and compensation data, performed data preprocessing, and built a PyTorch neural network to predict employee turnover.
+
 Project 3<br>
+Exploratory Data Analysis (EDA): Used Python libraries such as Pandas, Matplotlib, and Seaborn to explore datasets, analyze statistical patterns, and create visualizations to identify relationships between variables.
+
 Project 4<br>
+Business Risk Simulation: Used AI-assisted Python programming and Monte Carlo simulations to evaluate business uncertainties, visualize operational risks, and provide data-driven recommendations.
+
 Project 5<br>
+ AI-Powered Business Automation: Simulated how an AI-powered one-person business can use AI tools and APIs to automate tasks across different business roles and functions in a retail/e-commerce organization.
+
 Project 6<br>
+Customer Segmentation and Personalized Marketing: Applied unsupervised machine learning to identify customer segments based on purchasing behavior and used Generative AI to create personalized marketing messages and sales pitches.
+
 Project 7<br>
+Enterprise AI Orchestration: Simulated an AI-driven corporate environment by implementing task classification, AI agent workflows, model drift monitoring, and ROI calculations across operations, finance, and product development.
+
 Link to the Project Notebooks:<br>
 https://drive.google.com/drive/folders/11AFxgreeVPlZLMu9iE9Yo_pHHjEeBMOV?usp=sharing
